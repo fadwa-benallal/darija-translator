@@ -1,0 +1,6 @@
+target/
+node_modules/
+.idea/
+.expo/
+*.log
+cle-gemini.txt

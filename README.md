@@ -92,9 +92,6 @@ cd client-php
 php client_darija.php
 ```
 
-## Bonus
-
-- 🔊 Lecture à voix haute de la traduction : extension Chrome (`speechSynthesis`) et application mobile (`expo-speech`).
 - 📱 Application mobile testée sur un vrai téléphone Android, via le réseau local.
 
 ## Sécurité
